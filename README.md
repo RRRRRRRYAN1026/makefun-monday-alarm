@@ -3,8 +3,8 @@
 Monday Ate My Alarm
 
 ![make.fun badge](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0.svg)
-![make.fun rank](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0/RRRRRRRRYAN1026/makefun-monday-alarm/rank.svg)
-![make.fun reward](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0/RRRRRRRRYAN1026/makefun-monday-alarm/reward.svg)
+![make.fun rank](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0/RRRRRRRYAN1026/makefun-monday-alarm/rank.svg)
+![make.fun reward](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0/RRRRRRRYAN1026/makefun-monday-alarm/reward.svg)
 
 make.fun bounty: https://make.fun/bounty/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0
 
